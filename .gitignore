@@ -1,0 +1,6 @@
+# This repo (agent-root) is only the worker's binding directory.
+# Track nothing except the agent rules file; everything else here is a
+# local checkout of another project with its own git repository.
+/*
+!/.gitignore
+!/AGENTS.md
